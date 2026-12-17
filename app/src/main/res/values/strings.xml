@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Universal Screen Translator</string>
+    <string name="privacy">Your screen is read only when you tap the bubble. OCR and translation run on this phone. Do not scan passwords or OTPs. Long-press the bubble to stop.</string>
+    <string name="overlay">Allow display over other apps</string>
+    <string name="model">Download Hindi model</string>
+    <string name="start">Start translator</string>
+    <string name="stop">Stop translator</string>
+    <string name="copy_translation">Copy Hindi</string>
+    <string name="copy_original">Copy English</string>
+    <string name="retry">Retry</string>
+    <string name="close">Close</string>
+</resources>
